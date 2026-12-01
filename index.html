@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waqas Vegetable Accounts | ویجیٹیبل کھاتا</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+
+  <!-- 1. لاگ ان اسکرین -->
+  <section id="login-screen" class="login-wrapper">
+    <div class="login-card">
+      <img src="logo.png" alt="Logo" class="login-logo" />
+      <h1 class="login-title">Waqas Vegetable Accounts</h1>
+      <p class="login-subtitle">ویجیٹیبل کھاتا سسٹم میں خوش آمدید</p>
+
+      <form id="login-form">
+        <div class="input-group">
+          <label for="email"><i class="fa-solid fa-envelope"></i> ای میل (Email)</label>
+          <input type="email" id="email" placeholder="اپنا ای میل لکھیں" required />
+        </div>
+
+        <div class="input-group">
+          <label for="password"><i class="fa-solid fa-lock"></i> پاسورڈ (Password)</label>
+          <input type="password" id="password" placeholder="••••••••" required />
+        </div>
+
+        <p id="login-error" class="error-msg"></p>
+
+        <button type="submit" id="login-submit-btn" class="btn-login">
+          لاگ ان کریں <i class="fa-solid fa-right-to-bracket"></i>
+        </button>
+
+        <button type="button" id="reset-password-btn" class="btn-reset">
+          پاسورڈ بھول گئے / تبدیل کریں؟
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. ہوم پیج -->
+  <div id="app-screen" class="app-wrapper hidden">
+    <header class="top-bar">
+      <button id="menu-btn" class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+      <div class="brand-text">
+        <h2 class="brand-en">Waqas Vegetable Accounts</h2>
+        <span class="brand-ur">ویجیٹیبل کھاتا</span>
+      </div>
+      <div class="logo-box"><img src="logo.png" alt="Logo" class="top-logo" /></div>
+    </header>
+
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <img src="logo.png" alt="Logo" class="sidebar-logo" />
+        <div><h3>Waqas Accounts</h3><small>پرسنل کھاتا سسٹم</small></div>
+        <button id="close-menu" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item active"><i class="fa-solid fa-house"></i><div><strong>Home / Dashboard</strong><span>مکمل کاروباری خلاصہ</span></div></a>
+        <a href="areas.html" class="nav-item"><i class="fa-solid fa-map-location-dot"></i><div><strong>Areas / علاقے</strong><span>علاقوں اور دکانوں کی فہرست</span></div></a>
+        <a href="shops.html" class="nav-item"><i class="fa-solid fa-store"></i><div><strong>All Shops / تمام دکانیں</strong><span>تمام دکانیں ایک جگہ</span></div></a>
+        <a href="udhaar.html" class="nav-item"><i class="fa-solid fa-hand-holding-heart"></i><div><strong>ادھار کا حساب</strong><span>ذاتی ادھار اور واپسی کا کھاتا</span></div></a>
+        <a href="payments.html" class="nav-item"><i class="fa-solid fa-hand-holding-dollar"></i><div><strong>Payments / وصولیاں</strong><span>تمام وصول شدہ رقوم</span></div></a>
+        <a href="reports.html" class="nav-item"><i class="fa-solid fa-chart-line"></i><div><strong>Reports / رپورٹس</strong><span>ماہانہ اور روزانہ حساب</span></div></a>
+        <a href="settings.html" class="nav-item"><i class="fa-solid fa-gear"></i><div><strong>Settings / سیٹنگز</strong><span>بیک اپ اور سیٹنگز</span></div></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="logout-btn" class="btn-logout"><i class="fa-solid fa-right-from-bracket"></i> لاگ آؤٹ کریں</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="welcome-banner">
+        <div><h3>السلام علیکم!</h3><p id="today-date"></p></div>
+        <div class="badge-live">● فعال کھاتا</div>
+      </div>
+
+      <section class="summary-grid">
+        <div class="summary-card card-green">
+          <span>آج کی کل وصولی</span>
+          <strong id="today-received">Rs. 0</strong>
+        </div>
+        <div class="summary-card card-red">
+          <span>کل بقایا (باقی)</span>
+          <strong id="total-pending">Rs. 0</strong>
+        </div>
+      </section>
+
+      <h3 class="section-title">فوری کام (Quick Actions)</h3>
+      <section class="action-grid">
+        <a href="areas.html" class="action-card">
+          <div class="icon-circle bg-green"><i class="fa-solid fa-map-location-dot"></i></div>
+          <span>علاقے دیکھیں</span>
+        </a>
+        <a href="shops.html" class="action-card">
+          <div class="icon-circle bg-gold"><i class="fa-solid fa-store"></i></div>
+          <span>تمام دکانیں</span>
+        </a>
+        <a href="udhaar.html" class="action-card">
+          <div class="icon-circle bg-purple"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <span>ادھار کا حساب</span>
+        </a>
+        <a href="payments.html" class="action-card">
+          <div class="icon-circle bg-blue"><i class="fa-solid fa-money-bill-wave"></i></div>
+          <span>وصولیاں</span>
+        </a>
+      </section>
+
+      <div class="section-header">
+        <h3 class="section-title">حالیہ لین دین</h3>
+      </div>
+
+      <section id="recent-transactions-list">
+        <p class="demo-note"><i class="fa-solid fa-receipt"></i> ابھی تک کوئی لین دین درج نہیں ہوا۔</p>
+      </section>
+    </main>
+
+    <footer class="bottom-bar">
+      <a href="index.html" class="bottom-item active"><i class="fa-solid fa-house"></i><span>ہوم</span></a>
+      <a href="areas.html" class="bottom-item"><i class="fa-solid fa-map-location-dot"></i><span>علاقے</span></a>
+      <a href="udhaar.html" class="bottom-item"><i class="fa-solid fa-hand-holding-heart"></i><span>ادھار</span></a>
+      <a href="settings.html" class="bottom-item"><i class="fa-solid fa-gear"></i><span>سیٹنگز</span></a>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

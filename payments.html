@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وصولیاں | Waqas Vegetable Accounts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="top-bar">
+      <a href="index.html" class="menu-btn"><i class="fa-solid fa-arrow-right"></i></a>
+      <div class="brand-text">
+        <h2 class="brand-en">Payments / وصولیاں</h2>
+        <span class="brand-ur">تمام وصول شدہ رقوم کا ریکارڈ</span>
+      </div>
+      <div class="logo-box"><img src="logo.png" alt="Logo" class="top-logo" /></div>
+    </header>
+
+    <main class="main-content">
+      <section class="form-card">
+        <h3 class="section-title"><i class="fa-solid fa-calendar-day"></i> تاریخ کے حساب سے دیکھیں</h3>
+        <div class="inline-form">
+          <input type="date" id="filter-date" />
+          <button type="button" id="show-all-btn" class="btn-primary">سب دیکھیں</button>
+        </div>
+      </section>
+
+      <section class="summary-grid" style="grid-template-columns: 1fr;">
+        <div class="summary-card card-green">
+          <span id="pay-summary-label">کل وصول شدہ رقم</span>
+          <strong id="pay-total-amount">Rs. 0</strong>
+        </div>
+      </section>
+
+      <div class="section-header">
+        <h3 class="section-title">وصولیوں کی تفصیل</h3>
+        <span id="pay-count" class="badge-live">0 انٹریز</span>
+      </div>
+
+      <section id="payments-list">
+        <p class="demo-note">ڈیٹا لوڈ ہو رہا ہے...</p>
+      </section>
+    </main>
+
+    <footer class="bottom-bar">
+      <a href="index.html" class="bottom-item"><i class="fa-solid fa-house"></i><span>ہوم</span></a>
+      <a href="areas.html" class="bottom-item"><i class="fa-solid fa-map-location-dot"></i><span>علاقے</span></a>
+      <a href="udhaar.html" class="bottom-item"><i class="fa-solid fa-hand-holding-heart"></i><span>ادھار</span></a>
+      <a href="settings.html" class="bottom-item"><i class="fa-solid fa-gear"></i><span>سیٹنگز</span></a>
+    </footer>
+  </div>
+  <script type="module" src="payments.js"></script>
+</body>
+</html>
