@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دکان کا کھاتا | Waqas Vegetable Accounts</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app-wrapper">
+
+    <header class="top-bar">
+
+      <a id="back-to-shops" href="shops.html" class="menu-btn">
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <div class="brand-text">
+        <h2 class="brand-en" id="ledger-shop-name">دکان کا کھاتا</h2>
+        <span class="brand-ur" id="ledger-total-balance">کل بقایا: Rs. 0</span>
+      </div>
+
+      <div class="logo-box">
+        <img src="logo.png" alt="Logo" class="top-logo" />
+      </div>
+
+    </header>
+
+    <main class="main-content">
+
+      <section class="form-card">
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+
+          <h3 class="section-title" style="margin:0;">
+            <i class="fa-solid fa-pen-to-square"></i>
+            نئی انٹری
+          </h3>
+
+          <span id="entry-today-date" class="badge-live"></span>
+
+        </div>
+
+        <form id="add-entry-form">
+
+          <div class="ledger-inputs">
+
+            <div>
+              <label>آج کا بل (Rs)</label>
+              <input type="number" id="entry-bill" placeholder="مثلاً 3000" min="0" />
+            </div>
+
+            <div>
+              <label>وصول رقم (Rs)</label>
+              <input type="number" id="entry-received" placeholder="مثلاً 2000" min="0" />
+            </div>
+
+          </div>
+
+          <div class="live-bal-preview" id="preview-balance">
+            بل اور وصول رقم لکھیں
+          </div>
+
+          <button type="submit" id="save-entry-btn" class="btn-login" style="margin-top:10px; padding:10px;">
+            کھاتے میں درج کریں
+            <i class="fa-solid fa-check"></i>
+          </button>
+
+        </form>
+
+      </section>
+
+      <section class="khata-table-wrapper">
+
+        <table class="khata-table">
+
+          <thead>
+            <tr>
+              <th>تاریخ</th>
+              <th>بل</th>
+              <th>وصول</th>
+              <th>بقایا</th>
+              <th>بقایا وصول</th>
+              <th>ایڈوانس</th>
+            </tr>
+          </thead>
+
+          <tbody id="ledger-tbody">
+
+            <tr>
+              <td colspan="6" style="padding:15px;">
+                حساب لوڈ ہو رہا ہے...
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="ledger.js"></script>
+
+</body>
+</html>

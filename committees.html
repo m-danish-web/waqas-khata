@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BC / کمیٹی کا حساب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-wrapper committee-app">
+<header class="top-bar">
+<a href="index.html#open-menu" class="menu-btn" aria-label="واپس"><i class="fa-solid fa-arrow-right"></i></a>
+<div class="brand-text"><h2 class="brand-en">BC / Committee</h2><span class="brand-ur">کمیٹی کا حساب</span></div>
+<div class="logo-box"><img src="logo.png" class="top-logo" alt="Logo"></div>
+</header>
+<main class="main-content">
+<div id="committee-home">
+<button id="show-create" class="committee-btn create-toggle"><i class="fa-solid fa-plus"></i> نئی کمیٹی بنائیں</button>
+<section id="create-panel" class="form-card committee-card" hidden>
+<h3 class="section-title">نئی کمیٹی کی تفصیلات</h3>
+<form id="committee-form" class="committee-form">
+<label for="c-title">کمیٹی کا نام</label><input id="c-title" required placeholder="کمیٹی کا نام">
+<label for="c-amount">ہر ممبر کی ماہانہ رقم (روپے)</label><input id="c-amount" type="number" min="1" required placeholder="10000">
+<label for="c-count">کل ممبران</label><input id="c-count" type="number" min="1" required placeholder="10">
+<label for="c-start">شروع ہونے کی تاریخ</label><input id="c-start" type="date" required>
+<label for="c-end">ختم ہونے کی تاریخ</label><input id="c-end" type="date" required>
+<p id="c-total" class="demo-note">کل کمیٹی کی رقم: Rs. 0</p>
+<button class="committee-btn" type="submit" id="c-save">رجسٹر کریں</button>
+<button class="committee-btn secondary-committee-btn" type="button" id="cancel-create">منسوخ کریں</button>
+</form>
+</section>
+<div class="section-header"><h3 class="section-title">آپ کی کمیٹیاں</h3></div>
+<div id="committee-list">ڈیٹا لوڈ ہو رہا ہے...</div>
+</div>
+<section id="committee-detail" hidden></section>
+</main>
+<footer class="bottom-bar">
+<a href="index.html" class="bottom-item"><i class="fa-solid fa-house"></i><span>ہوم</span></a>
+<a href="areas.html" class="bottom-item"><i class="fa-solid fa-map"></i><span>علاقے</span></a>
+<a href="udhaar.html" class="bottom-item"><i class="fa-solid fa-hand-holding-heart"></i><span>ادھار</span></a>
+<a href="settings.html" class="bottom-item"><i class="fa-solid fa-gear"></i><span>سیٹنگز</span></a>
+</footer>
+</div>
+<script type="module" src="committees.js"></script>
+</body></html>

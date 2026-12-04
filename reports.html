@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رپورٹس | Waqas Vegetable Accounts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="top-bar">
+      <a href="index.html#open-menu" class="menu-btn"><i class="fa-solid fa-arrow-right"></i></a>
+      <div class="brand-text">
+        <h2 class="brand-en">Reports / رپورٹس</h2>
+        <span class="brand-ur">روزانہ، ہفتہ وار اور ماہانہ حساب</span>
+      </div>
+      <div class="logo-box"><img src="logo.png" alt="Logo" class="top-logo" /></div>
+    </header>
+
+    <main class="main-content">
+      <section class="form-card">
+        <h3 class="section-title"><i class="fa-solid fa-filter"></i> رپورٹ کا دورانیہ منتخب کریں</h3>
+        <select id="report-period" style="width:100%; padding:11px; border:1.5px solid #cbd5e1; border-radius:10px; font-size:0.95rem;">
+          <option value="today">آج کا حساب</option>
+          <option value="week">پچھلے 7 دن (ہفتہ وار)</option>
+          <option value="month" selected>اس مہینے کا حساب</option>
+          <option value="all">مکمل حساب (اب تک کا)</option>
+        </select>
+      </section>
+
+      <section class="summary-grid">
+        <div class="summary-card" style="background:linear-gradient(135deg,#1e40af,#3b82f6);">
+          <span>کل بل</span>
+          <strong id="rep-bill">Rs. 0</strong>
+        </div>
+        <div class="summary-card card-green">
+          <span>کل وصولی</span>
+          <strong id="rep-received">Rs. 0</strong>
+        </div>
+        <div class="summary-card card-red">
+          <span>دکانوں کا کل بقایا</span>
+          <strong id="rep-shop-pending">Rs. 0</strong>
+        </div>
+        <div class="summary-card" style="background:linear-gradient(135deg,#7e22ce,#c084fc);">
+          <span>ادھار کا کل بقایا</span>
+          <strong id="rep-udhaar-pending">Rs. 0</strong>
+        </div>
+      </section>
+
+      <div class="section-header">
+        <h3 class="section-title">جن دکانوں پر بقایا ہے</h3>
+      </div>
+
+      <section id="pending-shops-list">
+        <p class="demo-note">ڈیٹا لوڈ ہو رہا ہے...</p>
+      </section>
+    </main>
+
+    <footer class="bottom-bar">
+      <a href="index.html" class="bottom-item"><i class="fa-solid fa-house"></i><span>ہوم</span></a>
+      <a href="areas.html" class="bottom-item"><i class="fa-solid fa-map-location-dot"></i><span>علاقے</span></a>
+      <a href="udhaar.html" class="bottom-item"><i class="fa-solid fa-hand-holding-heart"></i><span>ادھار</span></a>
+      <a href="settings.html" class="bottom-item"><i class="fa-solid fa-gear"></i><span>سیٹنگز</span></a>
+    </footer>
+  </div>
+  <script type="module" src="reports.js"></script>
+</body>
+</html>

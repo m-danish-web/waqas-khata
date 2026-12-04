@@ -1,0 +1,50 @@
+content://com.android.externalstorage.documents/tree/primary%3ADocuments%2FWaqas%20Vegetable%20Accounts::primary:Documents/Waqas Vegetable Accounts/udhaar.html<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ادھار کا حساب | Waqas Vegetable Accounts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="top-bar">
+      <a href="index.html#open-menu" class="menu-btn"><i class="fa-solid fa-arrow-right"></i></a>
+      <div class="brand-text">
+        <h2 class="brand-en">Borrower / ادھار کا حساب</h2>
+        <span class="brand-ur">ادھار لینے والوں کی فہرست</span>
+      </div>
+      <div class="logo-box"><img src="logo.png" alt="Logo" class="top-logo" /></div>
+    </header>
+
+    <main class="main-content">
+      <section class="form-card">
+        <h3 class="section-title"><i class="fa-solid fa-user-plus"></i> ادھار لینے والے کا نام درج کریں</h3>
+        <form id="add-udhaar-person-form" class="inline-form">
+          <input type="text" id="person-name" placeholder="نام لکھیں" required />
+          <button type="submit" id="save-person-btn" class="btn-primary">شامل کریں</button>
+        </form>
+      </section>
+
+      <div class="section-header">
+        <h3 class="section-title">تمام افراد</h3>
+        <span id="persons-count" class="badge-live">0 افراد</span>
+      </div>
+
+      <section id="persons-list"><p class="demo-note">ڈیٹا لوڈ ہو رہا ہے...</p></section>
+    </main>
+
+    <footer class="bottom-bar">
+      <a href="index.html" class="bottom-item"><i class="fa-solid fa-house"></i><span>ہوم</span></a>
+      <a href="areas.html" class="bottom-item"><i class="fa-solid fa-map-location-dot"></i><span>علاقے</span></a>
+      <a href="udhaar.html" class="bottom-item active"><i class="fa-solid fa-hand-holding-heart"></i><span>ادھار</span></a>
+      <a href="settings.html" class="bottom-item"><i class="fa-solid fa-gear"></i><span>سیٹنگز</span></a>
+    </footer>
+  </div>
+  <script type="module" src="udhaar.js"></script>
+</body>
+</html>
